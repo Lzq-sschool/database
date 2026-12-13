@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مدرسة لزق | ٢٠٢٦–٢٠٢٧</title><meta name="description" content="الموقع التعريفي لمدرسة لزق للصفوف من الأول إلى الثامن"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="design.css"><script defer src="timetable-data.js"></script><script defer src="school.js"></script></head>
+<body><header><div class="wrap top"><a class="brand" href="#home"><span class="seal">ل</span><span>مدرسة لزق<small>الصفوف ١–٨</small></span></a><nav aria-label="أقسام الموقع"><a href="#students">الطلبة والشعب</a><a href="#timetables">الجداول</a><a href="#facilities">المبنى</a><a href="#teachers">الهيئة التعليمية</a><a href="#team">الكادر المدرسي</a></nav></div></header>
+<main id="home"><section class="hero"><div class="wrap hero-inner"><div><p class="eyebrow">ولاية المضيبي · محافظة شمال الشرقية</p><h1>مدرسة لزق<span>للصفوف من الأول إلى الثامن</span></h1><p class="vision">تعليمٌ نوعيٌّ يوظّف التقانة، لمتعلّمٍ رياديٍّ راسخِ القيم، متمكّنٍ من مهارات القرن الحادي والعشرين، وفاعلٍ في مجتمع المعرفة.</p><div class="hero-actions"><a class="button" href="#students">استكشفي الصفوف</a><a class="outline" href="#teachers">دليل المعلمات</a></div></div>
+<a href="#facilities" class="plan-cover"><img src="hero-plan.webp" alt="جزء من مخطط الطابق الأرضي لمدرسة لزق"><span>استكشفي مخطط المدرسة</span></a></div></section>
+<div class="wrap"><div class="identity-line"><span>العام الدراسي <strong>٢٠٢٦–٢٠٢٧م</strong></span><span>رمز المدرسة <strong>٦٣١٨</strong></span></div>
+<div class="metrics" aria-label="أبرز الأعداد"><a href="#students"><b>٦٦٩</b>طالبًا وطالبة</a><a href="#students"><b>٢٧</b>شعبة في الكشف</a><a href="#teachers"><b>٥٧</b>معلمة في الحصر المحدّث</a><a href="#facilities"><b>٢٧</b>فصلًا دراسيًا</a></div>
+<section id="students"><h2>الطلبة والشعب</h2><p>بحسب كشف ١١ نوفمبر ٢٠٢٦م، يبلغ إجمالي الطلبة <strong>٦٦٩</strong>، منهم <strong>٢٣١ طالبًا</strong> و<strong>٤٣٨ طالبة</strong>.<br>في الصفوف ١–٤، يوجد ٤٣٩ طالبًا وطالبة في ١٧ شعبة مشتركة. وفي الصفوف ٥–٨، توجد ٢٣٠ طالبة في ٨ شعب للإناث.</p><div class="grade-controls" aria-label="عرض الصفوف"><button data-group="all" aria-pressed="true">جميع الصفوف</button><button data-group="lower" aria-pressed="false">الصفوف ١–٤</button><button data-group="upper" aria-pressed="false">الصفوف ٥–٨</button></div><div class="grade-explorer"><div id="grades" class="grade-list"></div><aside id="grade-panel" class="grade-panel" aria-live="polite"></aside></div><p class="note">يضم الكشف ٢٧ شعبة، منها ٢٥ شعبة تضم طلبة في الصفوف ١–٨، وشعبتان مسجّلتان للصف التاسع بعدد طلبة صفر. متوسط الصفوف ١–٨ هو ٢٦٫٨ طالبًا وطالبة لكل شعبة.</p></section>
+<section id="timetables"><h2>جداول الصفوف والشعب</h2><p>اختاري الصف ثم الشعبة لعرض جدولها الأسبوعي كما ورد في الملف المرفق.</p><div class="search"><label>الصف<select id="schedule-grade"></select></label><label>الشعبة<select id="schedule-section"></select></label><button id="show-class" type="button">عرض الجدول</button></div></section>
+<section id="facilities"><h2>المبنى المدرسي</h2><h3>مخطط المدرسة</h3><div class="grade-controls floor-tabs" aria-label="طوابق المدرسة"><button type="button" data-floor="ground" aria-pressed="true">الطابق الأرضي</button><button type="button" data-floor="first" aria-pressed="false">الطابق الأول</button></div><div class="floor-explorer"><figure class="floor-preview"><div class="floor-stage"><img id="floor-image" src="ground-floor.jpg" alt="مخطط الطابق الأرضي لمدرسة لزق"><div id="floor-pins"></div></div><figcaption><button type="button" id="open-floor">تكبير المخطط</button></figcaption></figure><aside><h3>المرافق على المخطط</h3><div id="floor-places"></div><p id="floor-status" aria-live="polite"></p></aside></div><details><summary>أعداد مرافق المبنى</summary><div class="grid" id="rooms"></div><p class="note">فصل الدمج مذكور بعلامة (*) في التشكيلة، وعدده غير محدد.</p></details></section>
+<section id="teachers"><h2>الهيئة التعليمية</h2><p>دليل المعلمات المداومات بعد تحديث حالات النقل والانتداب والتكليف الإداري.</p><div class="directory-layout"><aside><h3>المواد الدراسية</h3><div id="subjects" class="subjects" aria-label="تصنيف المعلمات حسب المواد"></div></aside><div class="directory-content"><div class="search"><label>البحث باسم المعلمة<input id="query" type="search" placeholder="اكتبي اسمًا أو جزءًا منه"></label><label>التخصص<select id="specialty"><option value="">جميع التخصصات</option></select></label></div><p class="note schedule-note">النصاب الأسبوعي هو مجموع الحصص الظاهرة في جدول المعلمة المرفق. يُحسب الدرس الممتد عبر خانتين حصتين.</p><p id="matches" aria-live="polite"></p><div id="directory" class="grid"></div></div></div><details><summary>جداول بأسماء إضافية في الملف المرفق</summary><p>ورد الاسمان الآتيان في ملف الجداول خارج الحصر المحدّث للهيئة التعليمية.</p><div id="additional-timetables" class="grid"></div></details><details><summary>مقارنة الحصر الحالي بالتشكيلة المعتمدة</summary><div class="table-wrap"><table><thead><tr><th scope="col">التخصص</th><th scope="col">المعتمد</th><th scope="col">الحصر الحالي</th></tr></thead><tbody id="comparison"></tbody><tfoot><tr><th scope="row">الإجمالي</th><td>٥٧</td><td>٥٧</td></tr></tfoot></table></div><p class="note">يشمل المعتمد ثلاث وظائف لمعلّمات أُوَل في اللغة الإنجليزية والمجال الأول والمجال الثاني. الشرطة تعني أن العدد غير مدوّن.</p></details></section>
+<section id="team"><h2>الكادر المدرسي</h2>
+<div class="staff-overview" aria-label="حصر الكادر الفعلي">
+<div class="staff-total"><span>إجمالي الكادر الفعلي</span><strong>٧٥</strong></div>
+<a href="#teachers"><strong>٥٧</strong><span>معلمة على رأس العمل بالمدرسة</span></a>
+<a href="#staff-roles"><strong>١٠</strong><span>الإدارة والأخصائيات والفنيات</span></a>
+<a href="#staff-guards"><strong>٤</strong><span>حراس</span></a>
+<div><strong>٤</strong><span>عاملات نظافة</span></div>
+</div>
+<p>يُحتسب الحارس المتعاقد شهريًا ضمن الإجمالي. المعلمة المنتدبة خارج الحصر الفعلي بالمدرسة.</p>
+<div id="staff-roles">
+<h3 class="staff-heading">القيادة المدرسية</h3>
+<div class="grid leadership">
+<article><span>مديرة المدرسة</span><h4>حميدة حمد مبروك حمود القنوبي</h4></article>
+<article><span>مساعدة مديرة المدرسة</span><h4>لمياء سعيد علي البقلاني</h4></article>
+</div>
+<h3 class="staff-heading">الوظائف الإدارية والفنية والأخصائيات</h3>
+<div class="grid staff-directory">
+<article><h4>رياء حمد محمد حمد البراشدي</h4><span>أخصائية أنظمة مدرسية</span></article>
+<article><h4>مريم سليمان أحمد عبدالله الشبيبي</h4><span>أخصائية شؤون إدارية ومالية</span></article>
+<article><h4>رجاء سعيد ناصر سعيد الشبيبي</h4><span>أخصائية توجيه مهني</span></article>
+<article><h4>الغالية علي سعيد سالم البوسعيدي</h4><span>أخصائية مصادر تعلم</span></article>
+<article><h4>زكية حمد هائل سالم الهيملي</h4><span>أخصائية اجتماعية</span></article>
+<article><h4>شذى سالم عامر سليم الشبيبي</h4><span>أخصائية اجتماعية</span></article>
+<article><h4>إيمان سالم خميس علي الكندي</h4><span>فنية مختبر علوم</span></article>
+<article><h4>زهرة سالم عمير سالم الحبسي</h4><span>فنية دعم أجهزة مدرسية</span></article>
+</div>
+</div>
+<div id="staff-guards"><h3 class="staff-heading">الحراسة المدرسية</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">اسم الحارس</th><th scope="col">صفة العمل</th></tr></thead><tbody>
+<tr><th scope="row">صالح عامر سليم سلام الشبيبي</th><td>حارس أساسي</td></tr>
+<tr><th scope="row">عارف مصبح مسعود صريوخ الحبسي</th><td>حارس أساسي</td></tr>
+<tr><th scope="row">عمر علي محمد عزان الرمحي</th><td>حارس أساسي</td></tr>
+<tr><th scope="row">—</th><td>حارس بالتعاقد الشهري</td></tr>
+</tbody></table></div></div>
+<details><summary>تحديثات الهيئة التعليمية</summary><ul><li>آلاء ناصر سليمان الشبيبي وخديجة ناصر سعيد ناصر الشبيبي — انتقلتا.</li><li>حميدة خليفة سالم سعيد الحجري — منتدبة.</li></ul></details>
+</section></div></main><dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-header"><div><h2 id="viewer-title"></h2><div id="viewer-meta"></div></div><form method="dialog"><button aria-label="إغلاق العرض">إغلاق</button></form></div><div class="viewer-tools"><button id="zoom-out" type="button">تصغير</button><button id="zoom-in" type="button">تكبير</button><a id="open-original" target="_blank" rel="noopener">فتح بحجم كامل</a></div><div id="viewer-scroll" class="viewer-scroll" tabindex="0" aria-label="معاينة قابلة للتمرير"><img id="viewer-image" alt=""></div></dialog>
+<footer><div class="wrap"><strong>مدرسة لزق للصفوف (١–٨)</strong><p>المصادر: كشف توزيع الطلبة والشعب حسب الصف بتاريخ ١١ نوفمبر ٢٠٢٦م، والتشكيلة المدرسية المعتمدة ٢٠٢٦–٢٠٢٧، كشف الحضور المؤرخ في ٦ سبتمبر ٢٠٢٦، والتحديثات الإدارية المزوّدة، وجدولا الصفوف والمعلمات المرفقان.</p><small>الأرقام المدنية غير متاحة في الوثائق المرفقة.</small></div></footer></body></html>
